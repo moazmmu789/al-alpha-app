@@ -30,7 +30,6 @@ class LocalLLMClient(private val context: Context) {
                 val options = LlmInference.LlmInferenceOptions.builder()
                     .setModelPath(modelFile.absolutePath)
                     .setMaxTokens(256)
-                    .setTemperature(0.7f)
                     .setTopK(40)
                     .build()
 
