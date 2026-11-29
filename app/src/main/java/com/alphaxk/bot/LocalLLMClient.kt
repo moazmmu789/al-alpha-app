@@ -30,7 +30,6 @@ class LocalLLMClient(private val context: Context) {
                 val options = LlmInference.LlmInferenceOptions.builder()
                     .setModelPath(modelFile.absolutePath)
                     .setMaxTokens(256)
-                    .setTopK(40)
                     .build()
 
                 llmInference = LlmInference.createFromOptions(context, options)
