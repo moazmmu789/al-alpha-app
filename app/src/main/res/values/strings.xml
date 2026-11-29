@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">AlphaBot Pro</string>
-    <string name="accessibility_desc">يستخدم AlphaBot Pro خدمة إمكانية الوصول لمساعدتك في قراءة الشاشة، الكتابة، وتنفيذ الأوامر بالصوت بكفاءة تامة.</string>
+    <string name="accessibility_desc">خدمة إمكانية الوصول للتحكم بالصوت وقراءة الشاشة</string>
 </resources>
